@@ -1,0 +1,135 @@
+<html lang="fr">
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puech de la Joie</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1517486808906-6ca8b3f04846');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#2ecc71;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact{
+    background:#2ecc71;
+    color:white;
+    text-align:center;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Puech de la Joie</h1>
+        <p>Centre de loisirs et d'aventures pour enfants</p>
+        <a href="#activites" class="btn">Découvrir</a>
+    </div>
+</header>
+
+<section id="activites">
+    <h2>Nos Activités</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>⚽ Sports</h3>
+            <p>Football, basket, jeux collectifs et tournois.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Créativité</h3>
+            <p>Peinture, dessin, bricolage et ateliers manuels.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌳 Nature</h3>
+            <p>Balades, découvertes et activités en plein air.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏊 Piscine</h3>
+            <p>Jeux aquatiques et moments de détente.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Téléphone : 05 XX XX XX XX</p>
+    <p>Email : contact@puechdelajoie.fr</p>
+</section>
+
+<footer>
+    © 2026 Puech de la Joie - Tous droits réservés
+</footer>
+
+</body>
+</html>
